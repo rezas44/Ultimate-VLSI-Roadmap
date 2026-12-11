@@ -24,5 +24,23 @@ jobs:
         run: make -C examples formal
       - name: Synthesize (Yosys)
         run: make -C examples synth
-      - name: cocotb
+
+  # cocotb runs on stable releases (Ubuntu's Icarus + cocotb from PyPI) rather
+  # than the nightly OSS CAD Suite, whose development builds of Icarus and
+  # cocotb can crash on simulator exit after all tests have passed.
+  cocotb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install Icarus Verilog and cocotb
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+          python -m pip install --upgrade pip
+          python -m pip install cocotb
+      - name: cocotb (Python testbench)
         run: make -C examples cocotb
