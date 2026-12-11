@@ -60,7 +60,12 @@ module uart_rx #(
           if (clk_cnt == HALF[CW-1:0]) begin       // middle of start bit
             clk_cnt <= '0;
             bit_idx <= '0;
-            state   <= rx_sync ? IDLE : DATA;      // still low? real start bit
+            // Still low at mid-bit means a real start bit; high again means a glitch.
+            // (An if/else rather than `rx_sync ? IDLE : DATA`: a ternary of two enum
+            // literals is a plain vector, and strict tools refuse to assign it to an
+            // enum variable without a cast.)
+            if (rx_sync) state <= IDLE;
+            else         state <= DATA;
           end else clk_cnt <= clk_cnt + 1'b1;
         end
         DATA: begin
