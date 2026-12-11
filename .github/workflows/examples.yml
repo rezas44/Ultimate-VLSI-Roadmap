@@ -1,0 +1,28 @@
+name: 🧪 Examples
+
+on:
+  push:
+    paths: ["examples/**", ".github/workflows/examples.yml"]
+  pull_request:
+    paths: ["examples/**", ".github/workflows/examples.yml"]
+  workflow_dispatch:
+
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: YosysHQ/setup-oss-cad-suite@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Lint (Verilator)
+        run: make -C examples lint
+      - name: Simulate (Icarus Verilog)
+        run: make -C examples sim
+      - name: Formal (SymbiYosys)
+        run: make -C examples formal
+      - name: Synthesize (Yosys)
+        run: make -C examples synth
+      - name: cocotb
+        run: make -C examples cocotb

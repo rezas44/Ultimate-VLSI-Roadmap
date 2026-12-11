@@ -1,0 +1,10 @@
+build/
+*.vcd
+*.fst
+*.vvp
+sim_build/
+results.xml
+__pycache__/
+03-sync-fifo/sync_fifo_prove/
+03-sync-fifo/sync_fifo_cover/
+05-asic-flow/runs/

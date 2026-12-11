@@ -1,0 +1,28 @@
+# SymbiYosys formal check of sync_fifo
+#   sby -f sync_fifo.sby          # runs both tasks
+#   sby -f sync_fifo.sby prove    # just the proof
+#
+# prove: bounded check from reset, plus k-induction (k = depth) so the
+#        assertions hold forever, not just for the first 10 cycles
+# cover: find a trace that reaches every cover() statement
+[tasks]
+prove
+cover
+
+[options]
+prove: mode prove
+prove: depth 10
+cover: mode cover
+cover: depth 20
+
+[engines]
+smtbmc
+
+[script]
+read -formal sync_fifo.sv
+# a small FIFO keeps the proof fast; the logic is identical for any power of two
+chparam -set DEPTH 4 sync_fifo
+prep -top sync_fifo
+
+[files]
+sync_fifo.sv

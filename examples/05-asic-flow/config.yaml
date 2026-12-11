@@ -1,0 +1,34 @@
+# =============================================================================
+# LibreLane configuration: pwm on SkyWater SKY130 (the default PDK)
+# -----------------------------------------------------------------------------
+#   python3 -m pip install librelane
+#   librelane --dockerized config.yaml        # run from this folder
+# Results land in runs/<tag>/  (final GDS in runs/<tag>/final/gds/)
+# Docs: https://librelane.readthedocs.io
+# =============================================================================
+
+DESIGN_NAME: pwm
+VERILOG_FILES: dir::src/pwm.sv
+
+CLOCK_PORT: clk
+CLOCK_PERIOD: 10            # ns -> 100 MHz
+
+# One SDC for both implementation and signoff. It has no set_propagated_clock,
+# so LibreLane treats clocks as ideal before CTS and propagated after it.
+# CLOCK_PERIOD above must match create_clock in the SDC.
+PNR_SDC_FILE: dir::constraints.sdc
+SIGNOFF_SDC_FILE: dir::constraints.sdc
+
+# Tiny design -> fixed 100 um x 100 um die (a relative size would be too small)
+FP_SIZING: absolute
+DIE_AREA: [0, 0, 100, 100]
+
+# Power grid: the SKY130 defaults are sized for big chips, so use straps
+# that fit a few times inside the 100 um die (same values as LibreLane's spm example)
+PDN_VOFFSET: 5
+PDN_HOFFSET: 5
+PDN_VWIDTH: 2
+PDN_HWIDTH: 2
+PDN_VPITCH: 30
+PDN_HPITCH: 30
+PDN_SKIPTRIM: true
