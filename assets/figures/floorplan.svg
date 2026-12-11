@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Floorplan of a chip die</title>
+  <desc id="desc">Top-down view of a chip die: an outer die boundary with a ring of I/O pads, an inner core area filled with horizontal standard-cell rows, three hard macros (SRAM, PLL, ADC) surrounded by keep-out halos, a power grid of VDD and VSS straps, and an H-tree clock network fanning out from a central clock buffer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111a3a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <marker id="lead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker>
+    <style>
+      .ftitle { font: 700 17px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .fsub { font: 400 13px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+      .m { font-family: Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #e2e8f0; }
+      .muted { fill: #94a3b8; }
+      .lbl { font: 600 13.5px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+      .lsub { font: 400 11.5px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .mac { font: 700 14px Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #f8fafc; letter-spacing: 1px; }
+      .leader { fill: none; stroke: #94a3b8; stroke-width: 1.2; }
+      .clk { fill: none; stroke: #fbbf24; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+      .clkglow { fill: none; stroke: #fbbf24; stroke-width: 7; stroke-opacity: 0.18; stroke-linecap: round; }
+      .leaf { fill: #fbbf24; animation: blink 1.2s ease-in-out infinite; }
+      .root { animation: blink 1.2s ease-in-out infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+  <rect width="900" height="620" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="620" rx="16" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="899" height="619" rx="16" fill="none" stroke="#475569" stroke-opacity="0.6"/>
+  <text class="ftitle" x="28" y="42">Figure: Anatomy of a floorplan</text>
+  <text class="fsub" x="28" y="63">Top-down view of a die after placement and clock-tree synthesis</text>
+  <rect x="210" y="90" width="480" height="480" rx="6" fill="#0d1428" stroke="#64748b" stroke-width="2"/>
+  <g fill="#334155" stroke="#94a3b8" stroke-width="1">
+    <rect x="253.0" y="96.0" width="16" height="26" rx="2"/>
+    <rect x="253.0" y="538.0" width="16" height="26" rx="2"/>
+    <rect x="295.0" y="96.0" width="16" height="26" rx="2"/>
+    <rect x="295.0" y="538.0" width="16" height="26" rx="2"/>
+    <rect x="337.0" y="96.0" width="16" height="26" rx="2"/>
+    <rect x="337.0" y="538.0" width="16" height="26" rx="2"/>
+    <rect x="379.0" y="96.0" width="16" height="26" rx="2"/>
+    <rect x="379.0" y="538.0" width="16" height="26" rx="2"/>
+    <rect x="421.0" y="96.0" width="16" height="26" rx="2"/>
+    <rect x="421.0" y="538.0" width="16" height="26" rx="2"/>
+    <rect x="463.0" y="96.0" width="16" height="26" rx="2"/>
+    <rect x="463.0" y="538.0" width="16" height="26" rx="2"/>
+    <rect x="505.0" y="96.0" width="16" height="26" rx="2"/>
+    <rect x="505.0" y="538.0" width="16" height="26" rx="2"/>
+    <rect x="547.0" y="96.0" width="16" height="26" rx="2"/>
+    <rect x="547.0" y="538.0" width="16" height="26" rx="2"/>
+    <rect x="589.0" y="96.0" width="16" height="26" rx="2"/>
+    <rect x="589.0" y="538.0" width="16" height="26" rx="2"/>
+    <rect x="631.0" y="96.0" width="16" height="26" rx="2"/>
+    <rect x="631.0" y="538.0" width="16" height="26" rx="2"/>
+    <rect x="216.0" y="133.0" width="26" height="16" rx="2"/>
+    <rect x="658.0" y="133.0" width="26" height="16" rx="2"/>
+    <rect x="216.0" y="175.0" width="26" height="16" rx="2"/>
+    <rect x="658.0" y="175.0" width="26" height="16" rx="2"/>
+    <rect x="216.0" y="217.0" width="26" height="16" rx="2"/>
+    <rect x="658.0" y="217.0" width="26" height="16" rx="2"/>
+    <rect x="216.0" y="259.0" width="26" height="16" rx="2"/>
+    <rect x="658.0" y="259.0" width="26" height="16" rx="2"/>
+    <rect x="216.0" y="301.0" width="26" height="16" rx="2"/>
+    <rect x="658.0" y="301.0" width="26" height="16" rx="2"/>
+    <rect x="216.0" y="343.0" width="26" height="16" rx="2"/>
+    <rect x="658.0" y="343.0" width="26" height="16" rx="2"/>
+    <rect x="216.0" y="385.0" width="26" height="16" rx="2"/>
+    <rect x="658.0" y="385.0" width="26" height="16" rx="2"/>
+    <rect x="216.0" y="427.0" width="26" height="16" rx="2"/>
+    <rect x="658.0" y="427.0" width="26" height="16" rx="2"/>
+    <rect x="216.0" y="469.0" width="26" height="16" rx="2"/>
+    <rect x="658.0" y="469.0" width="26" height="16" rx="2"/>
+    <rect x="216.0" y="511.0" width="26" height="16" rx="2"/>
+    <rect x="658.0" y="511.0" width="26" height="16" rx="2"/>
+  </g>
+  <g fill="#1e293b" stroke="#475569">
+    <rect x="216" y="96" width="24" height="24" rx="3"/>
+    <rect x="660" y="96" width="24" height="24" rx="3"/>
+    <rect x="216" y="540" width="24" height="24" rx="3"/>
+    <rect x="660" y="540" width="24" height="24" rx="3"/>
+  </g>
+  <rect x="262" y="142" width="376" height="376" fill="#111a33"/>
+  <g>
+    <rect x="268" y="148" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="160" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="172" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="184" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="196" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="208" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="220" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="232" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="244" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="256" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="268" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="280" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="292" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="304" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="316" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="328" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="340" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="352" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="364" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="376" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="388" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="400" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="412" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="424" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="436" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="448" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="460" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="472" width="364" height="10" fill="#17223e"/>
+    <rect x="268" y="484" width="364" height="10" fill="#1c2a4a"/>
+    <rect x="268" y="496" width="364" height="10" fill="#17223e"/>
+  </g>
+  <g stroke="#0f172a" stroke-width="1" opacity="0.8">
+    <path d="M277 148 v10 M290 148 v10 M311 148 v10 M321 148 v10 M332 148 v10 M358 148 v10 M370 148 v10 M390 148 v10 M400 148 v10 M425 148 v10 M440 148 v10 M450 148 v10 M461 148 v10 M483 148 v10 M505 148 v10 M516 148 v10 M532 148 v10 M543 148 v10 M569 148 v10 M591 148 v10 M601 148 v10 M613 148 v10 M272 160 v10 M293 160 v10 M303 160 v10 M319 160 v10 M329 160 v10 M355 160 v10 M368 160 v10 M386 160 v10 M408 160 v10 M421 160 v10 M447 160 v10 M459 160 v10 M477 160 v10 M503 160 v10 M517 160 v10 M529 160 v10 M544 160 v10 M564 160 v10 M576 160 v10 M602 160 v10 M613 160 v10 M623 160 v10 M279 172 v10 M305 172 v10 M327 172 v10 M346 172 v10 M369 172 v10 M392 172 v10 M412 172 v10 M430 172 v10 M446 172 v10 M460 172 v10 M476 172 v10 M487 172 v10 M505 172 v10 M530 172 v10 M554 172 v10 M573 172 v10 M596 172 v10 M614 172 v10 M625 172 v10 M280 184 v10 M302 184 v10 M316 184 v10 M335 184 v10 M348 184 v10 M372 184 v10 M394 184 v10 M404 184 v10 M415 184 v10 M441 184 v10 M460 184 v10 M479 184 v10 M499 184 v10 M523 184 v10 M546 184 v10 M557 184 v10 M568 184 v10 M585 184 v10 M609 184 v10 M620 184 v10 M276 196 v10 M299 196 v10 M317 196 v10 M338 196 v10 M358 196 v10 M367 196 v10 M390 196 v10 M410 196 v10 M424 196 v10 M436 196 v10 M460 196 v10 M470 196 v10 M485 196 v10 M503 196 v10 M516 196 v10 M532 196 v10 M553 196 v10 M574 196 v10 M598 196 v10 M609 196 v10 M623 196 v10 M278 208 v10 M304 208 v10 M321 208 v10 M334 208 v10 M356 208 v10 M382 208 v10 M399 208 v10 M421 208 v10 M441 208 v10 M462 208 v10 M478 208 v10 M491 208 v10 M502 208 v10 M516 208 v10 M529 208 v10 M545 208 v10 M561 208 v10 M570 208 v10 M594 208 v10 M608 208 v10 M625 208 v10 M272 220 v10 M285 220 v10 M307 220 v10 M333 220 v10 M353 220 v10 M372 220 v10 M385 220 v10 M410 220 v10 M420 220 v10 M443 220 v10 M469 220 v10 M490 220 v10 M511 220 v10 M532 220 v10 M553 220 v10 M565 220 v10 M589 220 v10 M610 220 v10 M620 220 v10 M273 232 v10 M288 232 v10 M311 232 v10 M325 232 v10 M337 232 v10 M356 232 v10 M366 232 v10 M378 232 v10 M387 232 v10 M400 232 v10 M426 232 v10 M438 232 v10 M458 232 v10 M467 232 v10 M478 232 v10 M493 232 v10 M514 232 v10 M527 232 v10 M544 232 v10 M564 232 v10 M584 232 v10 M608 232 v10 M620 232 v10 M279 244 v10 M302 244 v10 M326 244 v10 M350 244 v10 M368 244 v10 M379 244 v10 M392 244 v10 M404 244 v10 M423 244 v10 M440 244 v10 M464 244 v10 M478 244 v10 M503 244 v10 M512 244 v10 M527 244 v10 M552 244 v10 M572 244 v10 M585 244 v10 M611 244 v10 M620 244 v10 M276 256 v10 M287 256 v10 M304 256 v10 M329 256 v10 M349 256 v10 M363 256 v10 M383 256 v10 M399 256 v10 M425 256 v10 M451 256 v10 M476 256 v10 M495 256 v10 M511 256 v10 M526 256 v10 M542 256 v10 M563 256 v10 M579 256 v10 M594 256 v10 M619 256 v10 M277 268 v10 M286 268 v10 M295 268 v10 M312 268 v10 M336 268 v10 M353 268 v10 M368 268 v10 M388 268 v10 M411 268 v10 M431 268 v10 M451 268 v10 M462 268 v10 M478 268 v10 M490 268 v10 M506 268 v10 M530 268 v10 M545 268 v10 M564 268 v10 M579 268 v10 M603 268 v10 M612 268 v10 M277 280 v10 M288 280 v10 M300 280 v10 M321 280 v10 M336 280 v10 M360 280 v10 M374 280 v10 M396 280 v10 M415 280 v10 M426 280 v10 M447 280 v10 M470 280 v10 M491 280 v10 M502 280 v10 M516 280 v10 M530 280 v10 M543 280 v10 M552 280 v10 M565 280 v10 M588 280 v10 M601 280 v10 M625 280 v10 M274 292 v10 M300 292 v10 M326 292 v10 M339 292 v10 M348 292 v10 M357 292 v10 M369 292 v10 M394 292 v10 M407 292 v10 M429 292 v10 M444 292 v10 M459 292 v10 M468 292 v10 M485 292 v10 M500 292 v10 M518 292 v10 M543 292 v10 M559 292 v10 M578 292 v10 M595 292 v10 M621 292 v10 M274 304 v10 M284 304 v10 M304 304 v10 M327 304 v10 M352 304 v10 M374 304 v10 M399 304 v10 M412 304 v10 M438 304 v10 M451 304 v10 M476 304 v10 M501 304 v10 M510 304 v10 M533 304 v10 M547 304 v10 M556 304 v10 M569 304 v10 M583 304 v10 M596 304 v10 M620 304 v10 M280 316 v10 M290 316 v10 M309 316 v10 M334 316 v10 M359 316 v10 M385 316 v10 M409 316 v10 M421 316 v10 M447 316 v10 M457 316 v10 M473 316 v10 M488 316 v10 M505 316 v10 M515 316 v10 M527 316 v10 M552 316 v10 M575 316 v10 M601 316 v10 M610 316 v10 M621 316 v10 M277 328 v10 M302 328 v10 M327 328 v10 M342 328 v10 M359 328 v10 M382 328 v10 M407 328 v10 M433 328 v10 M457 328 v10 M482 328 v10 M498 328 v10 M523 328 v10 M540 328 v10 M566 328 v10 M581 328 v10 M604 328 v10 M617 328 v10 M273 340 v10 M294 340 v10 M317 340 v10 M336 340 v10 M347 340 v10 M363 340 v10 M385 340 v10 M396 340 v10 M411 340 v10 M429 340 v10 M441 340 v10 M454 340 v10 M474 340 v10 M487 340 v10 M504 340 v10 M517 340 v10 M540 340 v10 M556 340 v10 M568 340 v10 M589 340 v10 M613 340 v10 M627 340 v10 M274 352 v10 M296 352 v10 M321 352 v10 M342 352 v10 M361 352 v10 M383 352 v10 M398 352 v10 M418 352 v10 M437 352 v10 M448 352 v10 M468 352 v10 M477 352 v10 M496 352 v10 M522 352 v10 M545 352 v10 M568 352 v10 M577 352 v10 M598 352 v10 M617 352 v10 M276 364 v10 M301 364 v10 M312 364 v10 M324 364 v10 M340 364 v10 M352 364 v10 M363 364 v10 M380 364 v10 M397 364 v10 M407 364 v10 M421 364 v10 M438 364 v10 M451 364 v10 M473 364 v10 M490 364 v10 M511 364 v10 M524 364 v10 M550 364 v10 M575 364 v10 M599 364 v10 M618 364 v10 M276 376 v10 M286 376 v10 M300 376 v10 M322 376 v10 M333 376 v10 M350 376 v10 M359 376 v10 M370 376 v10 M387 376 v10 M398 376 v10 M414 376 v10 M425 376 v10 M442 376 v10 M454 376 v10 M477 376 v10 M486 376 v10 M505 376 v10 M531 376 v10 M553 376 v10 M570 376 v10 M583 376 v10 M593 376 v10 M618 376 v10 M273 388 v10 M287 388 v10 M304 388 v10 M314 388 v10 M328 388 v10 M343 388 v10 M361 388 v10 M379 388 v10 M404 388 v10 M419 388 v10 M437 388 v10 M460 388 v10 M485 388 v10 M499 388 v10 M516 388 v10 M536 388 v10 M545 388 v10 M562 388 v10 M572 388 v10 M581 388 v10 M590 388 v10 M615 388 v10 M275 400 v10 M300 400 v10 M324 400 v10 M340 400 v10 M363 400 v10 M375 400 v10 M397 400 v10 M421 400 v10 M447 400 v10 M468 400 v10 M493 400 v10 M511 400 v10 M526 400 v10 M542 400 v10 M561 400 v10 M576 400 v10 M589 400 v10 M610 400 v10 M272 412 v10 M285 412 v10 M294 412 v10 M305 412 v10 M322 412 v10 M344 412 v10 M358 412 v10 M368 412 v10 M379 412 v10 M400 412 v10 M425 412 v10 M443 412 v10 M459 412 v10 M477 412 v10 M487 412 v10 M510 412 v10 M524 412 v10 M538 412 v10 M555 412 v10 M578 412 v10 M587 412 v10 M604 412 v10 M624 412 v10 M280 424 v10 M299 424 v10 M315 424 v10 M325 424 v10 M343 424 v10 M358 424 v10 M378 424 v10 M392 424 v10 M401 424 v10 M420 424 v10 M441 424 v10 M452 424 v10 M476 424 v10 M493 424 v10 M518 424 v10 M533 424 v10 M549 424 v10 M574 424 v10 M583 424 v10 M594 424 v10 M611 424 v10 M622 424 v10 M278 436 v10 M288 436 v10 M309 436 v10 M318 436 v10 M336 436 v10 M354 436 v10 M370 436 v10 M381 436 v10 M406 436 v10 M419 436 v10 M440 436 v10 M459 436 v10 M483 436 v10 M496 436 v10 M514 436 v10 M527 436 v10 M537 436 v10 M562 436 v10 M584 436 v10 M609 436 v10 M622 436 v10 M280 448 v10 M289 448 v10 M305 448 v10 M316 448 v10 M325 448 v10 M335 448 v10 M348 448 v10 M368 448 v10 M380 448 v10 M401 448 v10 M424 448 v10 M450 448 v10 M460 448 v10 M469 448 v10 M495 448 v10 M511 448 v10 M535 448 v10 M552 448 v10 M561 448 v10 M584 448 v10 M595 448 v10 M620 448 v10 M273 460 v10 M298 460 v10 M309 460 v10 M333 460 v10 M350 460 v10 M361 460 v10 M378 460 v10 M394 460 v10 M409 460 v10 M425 460 v10 M448 460 v10 M472 460 v10 M493 460 v10 M504 460 v10 M528 460 v10 M546 460 v10 M556 460 v10 M571 460 v10 M582 460 v10 M595 460 v10 M614 460 v10 M276 472 v10 M289 472 v10 M298 472 v10 M322 472 v10 M332 472 v10 M356 472 v10 M373 472 v10 M385 472 v10 M400 472 v10 M424 472 v10 M442 472 v10 M467 472 v10 M485 472 v10 M508 472 v10 M531 472 v10 M554 472 v10 M566 472 v10 M592 472 v10 M607 472 v10 M625 472 v10 M279 484 v10 M288 484 v10 M306 484 v10 M329 484 v10 M340 484 v10 M365 484 v10 M388 484 v10 M405 484 v10 M426 484 v10 M441 484 v10 M456 484 v10 M467 484 v10 M478 484 v10 M491 484 v10 M516 484 v10 M533 484 v10 M553 484 v10 M566 484 v10 M591 484 v10 M608 484 v10 M620 484 v10 M275 496 v10 M299 496 v10 M323 496 v10 M344 496 v10 M353 496 v10 M367 496 v10 M376 496 v10 M400 496 v10 M423 496 v10 M444 496 v10 M462 496 v10 M475 496 v10 M497 496 v10 M517 496 v10 M538 496 v10 M557 496 v10 M569 496 v10 M588 496 v10 M597 496 v10 M616 496 v10"/>
+  </g>
+  <rect x="246" y="126" width="408" height="408" fill="none" stroke="#f472b6" stroke-width="3" stroke-opacity="0.8"/>
+  <rect x="253" y="133" width="394" height="394" fill="none" stroke="#60a5fa" stroke-width="3" stroke-opacity="0.8"/>
+  <g stroke-width="3" stroke-opacity="0.55">
+    <path d="M305 126 V534" stroke="#f472b6"/>
+    <path d="M313 133 V527" stroke="#60a5fa"/>
+    <path d="M399 126 V534" stroke="#f472b6"/>
+    <path d="M407 133 V527" stroke="#60a5fa"/>
+    <path d="M493 126 V534" stroke="#f472b6"/>
+    <path d="M501 133 V527" stroke="#60a5fa"/>
+    <path d="M587 126 V534" stroke="#f472b6"/>
+    <path d="M595 133 V527" stroke="#60a5fa"/>
+    <path d="M246 185 H654" stroke="#f472b6"/>
+    <path d="M253 193 H647" stroke="#60a5fa"/>
+    <path d="M246 279 H654" stroke="#f472b6"/>
+    <path d="M253 287 H647" stroke="#60a5fa"/>
+    <path d="M246 373 H654" stroke="#f472b6"/>
+    <path d="M253 381 H647" stroke="#60a5fa"/>
+    <path d="M246 467 H654" stroke="#f472b6"/>
+    <path d="M253 475 H647" stroke="#60a5fa"/>
+  </g>
+  <path class="clkglow" d="M356.0 330.0 H544.0 M356.0 236.0 V424.0 M309.0 236.0 H403.0 M309.0 189.0 V283.0 M403.0 189.0 V283.0 M309.0 424.0 H403.0 M309.0 377.0 V471.0 M403.0 377.0 V471.0 M544.0 236.0 V424.0 M497.0 236.0 H591.0 M497.0 189.0 V283.0 M591.0 189.0 V283.0 M497.0 424.0 H591.0 M497.0 377.0 V471.0 M591.0 377.0 V471.0"/>
+  <path class="clk" d="M582.0 230 V300.0 H462.0" stroke-dasharray="5 4" stroke-width="1.8"/>
+  <path class="clk" d="M356.0 330.0 H544.0 M356.0 236.0 V424.0 M309.0 236.0 H403.0 M309.0 189.0 V283.0 M403.0 189.0 V283.0 M309.0 424.0 H403.0 M309.0 377.0 V471.0 M403.0 377.0 V471.0 M544.0 236.0 V424.0 M497.0 236.0 H591.0 M497.0 189.0 V283.0 M591.0 189.0 V283.0 M497.0 424.0 H591.0 M497.0 377.0 V471.0 M591.0 377.0 V471.0"/>
+  <path class="clk" d="M450.0 330.0 V312.0" stroke-width="2"/>
+  <circle class="leaf" cx="309.0" cy="189.0" r="3.6" style="animation-delay:-0.00s"/>
+  <circle class="leaf" cx="309.0" cy="283.0" r="3.6" style="animation-delay:-0.15s"/>
+  <circle class="leaf" cx="403.0" cy="189.0" r="3.6" style="animation-delay:-0.30s"/>
+  <circle class="leaf" cx="403.0" cy="283.0" r="3.6" style="animation-delay:-0.45s"/>
+  <circle class="leaf" cx="309.0" cy="377.0" r="3.6" style="animation-delay:-0.00s"/>
+  <circle class="leaf" cx="309.0" cy="471.0" r="3.6" style="animation-delay:-0.15s"/>
+  <circle class="leaf" cx="403.0" cy="377.0" r="3.6" style="animation-delay:-0.30s"/>
+  <circle class="leaf" cx="403.0" cy="471.0" r="3.6" style="animation-delay:-0.45s"/>
+  <circle class="leaf" cx="497.0" cy="189.0" r="3.6" style="animation-delay:-0.00s"/>
+  <circle class="leaf" cx="497.0" cy="283.0" r="3.6" style="animation-delay:-0.15s"/>
+  <circle class="leaf" cx="591.0" cy="189.0" r="3.6" style="animation-delay:-0.30s"/>
+  <circle class="leaf" cx="591.0" cy="283.0" r="3.6" style="animation-delay:-0.45s"/>
+  <circle class="leaf" cx="497.0" cy="377.0" r="3.6" style="animation-delay:-0.00s"/>
+  <circle class="leaf" cx="497.0" cy="471.0" r="3.6" style="animation-delay:-0.15s"/>
+  <circle class="leaf" cx="591.0" cy="377.0" r="3.6" style="animation-delay:-0.30s"/>
+  <circle class="leaf" cx="591.0" cy="471.0" r="3.6" style="animation-delay:-0.45s"/>
+  <g class="root"><path d="M438.0 288.0 L462.0 288.0 L450.0 312.0 z" fill="#fbbf24" stroke="#0b1020" stroke-width="1.5"/></g>
+  <rect x="424.0" y="266.0" width="52" height="18" rx="9" fill="#0b1020" stroke="#fbbf24" stroke-opacity="0.7"/>
+  <text class="m" x="450.0" y="279.0" font-size="11" text-anchor="middle" fill="#fbbf24">CLK</text>
+  <rect x="268" y="148" width="166" height="120" rx="4" fill="#0d1428" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="276" y="156" width="150" height="104" rx="3" fill="#18233f" stroke="#22d3ee" stroke-width="1.8"/>
+  <rect x="276" y="156" width="150" height="104" rx="3" fill="#22d3ee" fill-opacity="0.12"/>
+  <rect x="286.0" y="254" width="6" height="4" fill="#22d3ee" fill-opacity="0.8"/>
+  <rect x="317.0" y="254" width="6" height="4" fill="#22d3ee" fill-opacity="0.8"/>
+  <rect x="348.0" y="254" width="6" height="4" fill="#22d3ee" fill-opacity="0.8"/>
+  <rect x="379.0" y="254" width="6" height="4" fill="#22d3ee" fill-opacity="0.8"/>
+  <rect x="410.0" y="254" width="6" height="4" fill="#22d3ee" fill-opacity="0.8"/>
+  <text class="mac" x="351.0" y="213.0" text-anchor="middle">SRAM</text>
+  <rect x="532" y="148" width="100" height="82" rx="4" fill="#0d1428" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="540" y="156" width="84" height="66" rx="3" fill="#18233f" stroke="#4ade80" stroke-width="1.8"/>
+  <rect x="540" y="156" width="84" height="66" rx="3" fill="#4ade80" fill-opacity="0.12"/>
+  <rect x="550.0" y="216" width="6" height="4" fill="#4ade80" fill-opacity="0.8"/>
+  <rect x="564.5" y="216" width="6" height="4" fill="#4ade80" fill-opacity="0.8"/>
+  <rect x="579.0" y="216" width="6" height="4" fill="#4ade80" fill-opacity="0.8"/>
+  <rect x="593.5" y="216" width="6" height="4" fill="#4ade80" fill-opacity="0.8"/>
+  <rect x="608.0" y="216" width="6" height="4" fill="#4ade80" fill-opacity="0.8"/>
+  <text class="mac" x="582.0" y="194.0" text-anchor="middle">PLL</text>
+  <rect x="500" y="404" width="132" height="108" rx="4" fill="#0d1428" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="508" y="412" width="116" height="92" rx="3" fill="#18233f" stroke="#a78bfa" stroke-width="1.8"/>
+  <rect x="508" y="412" width="116" height="92" rx="3" fill="#a78bfa" fill-opacity="0.12"/>
+  <rect x="518.0" y="498" width="6" height="4" fill="#a78bfa" fill-opacity="0.8"/>
+  <rect x="540.5" y="498" width="6" height="4" fill="#a78bfa" fill-opacity="0.8"/>
+  <rect x="563.0" y="498" width="6" height="4" fill="#a78bfa" fill-opacity="0.8"/>
+  <rect x="585.5" y="498" width="6" height="4" fill="#a78bfa" fill-opacity="0.8"/>
+  <rect x="608.0" y="498" width="6" height="4" fill="#a78bfa" fill-opacity="0.8"/>
+  <text class="mac" x="566.0" y="463.0" text-anchor="middle">ADC</text>
+  <rect x="262" y="142" width="376" height="376" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="7 4"/>
+  <path class="leader" d="M186 124 L195 124 L220 183.0"/>
+  <circle cx="220" cy="183.0" r="3.5" fill="#0b1020" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text class="lbl" x="180" y="128" text-anchor="end">I/O pads</text>
+  <text class="lsub" x="180" y="144" text-anchor="end">signals &amp; power in/out</text>
+  <path class="leader" d="M186 234 L292 234"/>
+  <circle cx="292" cy="234" r="3.5" fill="#0b1020" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text class="lbl" x="180" y="238" text-anchor="end">Hard macro</text>
+  <text class="lsub" x="180" y="254" text-anchor="end">pre-built block + halo</text>
+  <path class="leader" d="M186 396 L224 396 L284 396"/>
+  <circle cx="284" cy="396" r="3.5" fill="#0b1020" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text class="lbl" x="180" y="400" text-anchor="end">Standard-cell rows</text>
+  <text class="lsub" x="180" y="416" text-anchor="end">logic gates placed here</text>
+  <path class="leader" d="M186 496 L240 496 L262 496"/>
+  <circle cx="262" cy="496" r="3.5" fill="#0b1020" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text class="lbl" x="180" y="500" text-anchor="end">Core boundary</text>
+  <text class="lsub" x="180" y="516" text-anchor="end">where cells may be placed</text>
+  <path class="leader" d="M714 124 L705 124 L595 133"/>
+  <circle cx="595" cy="133" r="3.5" fill="#0b1020" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text class="lbl" x="720" y="128" text-anchor="start">Power straps</text>
+  <text class="lsub" x="720" y="144" text-anchor="start">VDD / VSS mesh</text>
+  <path class="leader" d="M714 336 L544.0 336"/>
+  <circle cx="544.0" cy="336" r="3.5" fill="#0b1020" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text class="lbl" x="720" y="340" text-anchor="start">Clock tree (CTS)</text>
+  <text class="lsub" x="720" y="356" text-anchor="start">H-tree: equal wire length</text>
+  <path class="leader" d="M714 436 L705 436 L624 436"/>
+  <circle cx="624" cy="436" r="3.5" fill="#0b1020" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text class="lbl" x="720" y="440" text-anchor="start">Hard macro</text>
+  <text class="lsub" x="720" y="456" text-anchor="start">analog / mixed-signal IP</text>
+  <path d="M210 592 h22" stroke="#f472b6" stroke-width="3"/>
+  <text class="t" x="240" y="596" font-size="12.5">VDD strap</text>
+  <path d="M331 592 h22" stroke="#60a5fa" stroke-width="3"/>
+  <text class="t" x="361" y="596" font-size="12.5">VSS strap</text>
+  <path d="M452 592 h22" stroke="#fbbf24" stroke-width="3"/>
+  <text class="t" x="482" y="596" font-size="12.5">Clock net</text>
+  <rect x="573" y="586" width="22" height="12" rx="2" fill="none" stroke="#94a3b8" stroke-dasharray="4 3"/>
+  <text class="t" x="603" y="596" font-size="12.5">Halo (keep-out)</text>
+</svg>

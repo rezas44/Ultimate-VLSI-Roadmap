@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc">
+  <title id="title">Two-stage Miller-compensated CMOS operational amplifier</title>
+  <desc id="desc">Transistor-level two-stage op-amp: NMOS differential pair M1 and M2 with PMOS current-mirror load M3 and M4 and NMOS tail source M5 form stage 1; PMOS common-source M6 with NMOS current-source load M7 forms stage 2. A Miller capacitor C_C in series with nulling resistor R_Z connects the stage-1 output X to Vout. I_BIAS and diode-connected M8 set the gate voltage of M5 and M7. Load capacitor C_L at the output.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111a3a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/>
+    </marker>
+    <marker id="arrW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e2e8f0"/>
+    </marker>
+    <marker id="arrM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#f87171"/>
+    </marker>
+
+    <style>
+      .ft { font: 700 17px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .fs { font: 400 13px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .t { font: 400 13px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+      .tb { font: 600 13px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+      .m { font: 400 12px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .n { font: 600 14px Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #e2e8f0; }
+      .ns { font: 400 12px Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #e2e8f0; }
+      .dev { font: 700 13px Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #67e8f9; }
+      .w { fill: none; stroke: #cbd5e1; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .dot { fill: #cbd5e1; }
+      .pin { fill: #0f172a; stroke: #cbd5e1; stroke-width: 2; }
+      .ch { stroke: #e2e8f0; stroke-width: 3.2; stroke-linecap: butt; }
+      .gp { stroke: #e2e8f0; stroke-width: 2.4; stroke-linecap: butt; }
+      .ax { fill: none; stroke: #94a3b8; stroke-width: 1.6; }
+      .guide { fill: none; stroke: #64748b; stroke-width: 1; stroke-dasharray: 4 4; }
+    </style>
+  </defs>
+  <rect width="1000" height="580" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="580" rx="16" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="998.5" height="578.5" rx="15.5" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text class="ft" x="28" y="38">Figure: Two-stage CMOS op-amp with Miller compensation</text>
+
+  <rect x="48" y="74" width="157" height="416" rx="10" fill="#fbbf24" fill-opacity="0.045" stroke="#fbbf24" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+  <text x="126.5" y="90" text-anchor="middle" style="font:700 11px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;letter-spacing:2px;fill:#fbbf24">BIAS</text>
+  <rect x="215" y="74" width="330" height="416" rx="10" fill="#22d3ee" fill-opacity="0.045" stroke="#22d3ee" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+  <text x="380.0" y="90" text-anchor="middle" style="font:700 11px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;letter-spacing:2px;fill:#22d3ee">STAGE 1</text>
+  <rect x="553" y="74" width="84" height="416" rx="10" fill="#f472b6" fill-opacity="0.045" stroke="#f472b6" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+  <text x="595.0" y="90" text-anchor="middle" style="font:700 11px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;letter-spacing:2px;fill:#f472b6">C<tspan font-size="0.72em" dy="4">C</tspan> + R<tspan font-size="0.72em" dy="4">Z</tspan></text>
+  <rect x="641" y="74" width="149" height="416" rx="10" fill="#a78bfa" fill-opacity="0.045" stroke="#a78bfa" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+  <text x="715.5" y="90" text-anchor="middle" style="font:700 11px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;letter-spacing:2px;fill:#a78bfa">STAGE 2</text>
+  <path class="w" d="M70 100 H880" stroke-width="2.6"/>
+  <text class="n" x="900" y="105">VDD</text>
+  <path class="w" d="M70 480 H880" stroke-width="2.6"/>
+  <text class="n" x="900" y="485">GND</text>
+  <line class="ch" x1="310" y1="138" x2="310" y2="192"/>
+  <line class="gp" x1="322" y1="145" x2="322" y2="185"/>
+  <path class="w" d="M310 143 H280 M310 187 H280"/>
+  <path d="M295 138 L305 143 L295 148 z" fill="#e2e8f0"/>
+  <circle cx="328" cy="165" r="5" fill="#0f172a" stroke="#e2e8f0" stroke-width="2"/>
+  <line class="ch" x1="410" y1="138" x2="410" y2="192"/>
+  <line class="gp" x1="398" y1="145" x2="398" y2="185"/>
+  <path class="w" d="M410 143 H440 M410 187 H440"/>
+  <path d="M425 138 L415 143 L425 148 z" fill="#e2e8f0"/>
+  <circle cx="392" cy="165" r="5" fill="#0f172a" stroke="#e2e8f0" stroke-width="2"/>
+  <path class="w" d="M280 100 L280 143"/>
+  <circle class="dot" cx="280" cy="100" r="3.6"/>
+  <path class="w" d="M440 100 L440 143"/>
+  <circle class="dot" cx="440" cy="100" r="3.6"/>
+  <path class="w" d="M333 165 L387 165"/>
+  <path class="w" d="M360 165 L360 210 L280 210"/>
+  <circle class="dot" cx="360" cy="165" r="3.6"/>
+  <circle class="dot" cx="280" cy="210" r="3.6"/>
+  <line class="ch" x1="250" y1="263" x2="250" y2="317"/>
+  <line class="gp" x1="238" y1="270" x2="238" y2="310"/>
+  <path class="w" d="M250 268 H280 M250 312 H280"/>
+  <path d="M261 307 L271 312 L261 317 z" fill="#e2e8f0"/>
+  <line class="ch" x1="470" y1="263" x2="470" y2="317"/>
+  <line class="gp" x1="482" y1="270" x2="482" y2="310"/>
+  <path class="w" d="M470 268 H440 M470 312 H440"/>
+  <path d="M459 307 L449 312 L459 317 z" fill="#e2e8f0"/>
+  <path class="w" d="M280 187 L280 268"/>
+  <path class="w" d="M440 187 L440 268"/>
+  <path class="w" d="M280 312 L280 345 L440 345 L440 312"/>
+  <circle class="dot" cx="360" cy="345" r="3.6"/>
+  <path class="w" d="M238 290 L200 290"/>
+  <circle class="pin" cx="200" cy="290" r="4"/>
+  <text class="n" x="188" y="295" text-anchor="end">V<tspan font-size="0.72em" dy="4">in−</tspan></text>
+  <path class="w" d="M482 290 L520 290"/>
+  <circle class="pin" cx="520" cy="290" r="4"/>
+  <text class="n" x="520" y="318" text-anchor="middle">V<tspan font-size="0.72em" dy="4">in+</tspan></text>
+  <line class="ch" x1="330" y1="383" x2="330" y2="437"/>
+  <line class="gp" x1="318" y1="390" x2="318" y2="430"/>
+  <path class="w" d="M330 388 H360 M330 432 H360"/>
+  <path d="M341 427 L351 432 L341 437 z" fill="#e2e8f0"/>
+  <path class="w" d="M360 345 L360 388"/>
+  <path class="w" d="M360 432 L360 480"/>
+  <circle class="dot" cx="360" cy="480" r="3.6"/>
+  <line class="ch" x1="150" y1="383" x2="150" y2="437"/>
+  <line class="gp" x1="162" y1="390" x2="162" y2="430"/>
+  <path class="w" d="M150 388 H120 M150 432 H120"/>
+  <path d="M139 427 L129 432 L139 437 z" fill="#e2e8f0"/>
+  <path class="w" d="M120 100 L120 210"/>
+  <circle class="dot" cx="120" cy="100" r="3.6"/>
+  <circle cx="120" cy="230" r="20" fill="#0f172a" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M120 219 V239" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrA)"/>
+  <text class="n" x="92" y="235" text-anchor="end" style="fill:#fcd34d">I<tspan font-size="0.72em" dy="4">BIAS</tspan></text>
+  <path class="w" d="M120 250 L120 388"/>
+  <path class="w" d="M120 432 L120 480"/>
+  <circle class="dot" cx="120" cy="480" r="3.6"/>
+  <path class="w" d="M162 410 L318 410"/>
+  <path class="w" d="M190 410 L190 360 L120 360"/>
+  <circle class="dot" cx="190" cy="410" r="3.6"/>
+  <circle class="dot" cx="120" cy="360" r="3.6"/>
+  <circle class="dot" cx="230" cy="410" r="3.6"/>
+  <path class="w" d="M230 410 V455 H353 A7 7 0 0 1 367 455 H620 V410 H658"/>
+  <text class="m" x="250" y="449">bias</text>
+  <line class="ch" x1="670" y1="188" x2="670" y2="242"/>
+  <line class="gp" x1="658" y1="195" x2="658" y2="235"/>
+  <path class="w" d="M670 193 H700 M670 237 H700"/>
+  <path d="M685 188 L675 193 L685 198 z" fill="#e2e8f0"/>
+  <circle cx="652" cy="215" r="5" fill="#0f172a" stroke="#e2e8f0" stroke-width="2"/>
+  <line class="ch" x1="670" y1="383" x2="670" y2="437"/>
+  <line class="gp" x1="658" y1="390" x2="658" y2="430"/>
+  <path class="w" d="M670 388 H700 M670 432 H700"/>
+  <path d="M681 427 L691 432 L681 437 z" fill="#e2e8f0"/>
+  <path class="w" d="M700 100 L700 193"/>
+  <circle class="dot" cx="700" cy="100" r="3.6"/>
+  <path class="w" d="M700 237 L700 388"/>
+  <path class="w" d="M700 432 L700 480"/>
+  <circle class="dot" cx="700" cy="480" r="3.6"/>
+  <path class="w" d="M440 215 L647 215"/>
+  <circle class="dot" cx="440" cy="215" r="3.6"/>
+  <text class="n" x="505" y="206" text-anchor="middle" style="fill:#67e8f9">X</text>
+  <path class="w" d="M700 300 L880 300"/>
+  <circle class="dot" cx="700" cy="300" r="3.6"/>
+  <circle class="pin" cx="880" cy="300" r="4"/>
+  <text class="n" x="892" y="305">V<tspan font-size="0.72em" dy="4">out</tspan></text>
+  <circle class="dot" cx="820" cy="300" r="3.6"/>
+  <path class="w" d="M820 300 L820 385.0"/>
+  <path class="w" d="M820 395.0 L820 480"/>
+  <path class="w" d="M805 385.0 H835 M805 395.0 H835" stroke-width="2.6"/>
+  <text class="n" x="842" y="396">C<tspan font-size="0.72em" dy="4">L</tspan></text>
+  <circle class="dot" cx="820" cy="480" r="3.6"/>
+  <circle class="dot" cx="565" cy="215" r="3.6"/>
+  <path class="w" d="M565 215 L565 340 L572 340"/>
+  <path class="w" d="M572 340 l3 -7 l6 14 l6 -14 l6 14 l6 -14 l6 14 l3 -7"/>
+  <path class="w" d="M614 340 L619 340"/>
+  <path class="w" d="M619 326 V354 M628 326 V354" stroke-width="2.6"/>
+  <path class="w" d="M628 340 L700 340"/>
+  <circle class="dot" cx="700" cy="340" r="3.6"/>
+  <text class="n" x="593" y="372" text-anchor="middle" style="fill:#f9a8d4">R<tspan font-size="0.72em" dy="4">Z</tspan></text>
+  <text class="n" x="624" y="318" text-anchor="middle" style="fill:#f9a8d4">C<tspan font-size="0.72em" dy="4">C</tspan></text>
+  <text class="dev" x="268" y="170" text-anchor="end">M3</text>
+  <text class="dev" x="452" y="170">M4</text>
+  <text class="dev" x="292" y="295">M1</text>
+  <text class="dev" x="428" y="295" text-anchor="end">M2</text>
+  <text class="dev" x="372" y="415">M5</text>
+  <text class="dev" x="108" y="415" text-anchor="end">M8</text>
+  <text class="dev" x="712" y="220">M6</text>
+  <text class="dev" x="712" y="415">M7</text>
+  <text class="m" x="360" y="232" text-anchor="middle">diode</text>
+  <rect x="48" y="528" width="292" height="32" rx="8" fill="#22d3ee" fill-opacity="0.08" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <circle cx="64" cy="544" r="4" fill="#22d3ee"/>
+  <text class="tb" x="76" y="548.5">Stage 1 (M1–M5)<tspan class="m" style="font-weight:400" dx="8">differential gain, mirror load</tspan></text>
+  <rect x="354" y="528" width="292" height="32" rx="8" fill="#a78bfa" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.45"/>
+  <circle cx="370" cy="544" r="4" fill="#a78bfa"/>
+  <text class="tb" x="382" y="548.5">Stage 2 (M6, M7)<tspan class="m" style="font-weight:400" dx="8">extra gain + output swing</tspan></text>
+  <rect x="660" y="528" width="292" height="32" rx="8" fill="#f472b6" fill-opacity="0.08" stroke="#f472b6" stroke-opacity="0.45"/>
+  <circle cx="676" cy="544" r="4" fill="#f472b6"/>
+  <text class="tb" x="688" y="548.5">C<tspan font-size="0.72em" dy="4">C</tspan><tspan dy="-4" dx="5">+</tspan><tspan dx="5">R</tspan><tspan font-size="0.72em" dy="4">Z</tspan><tspan dy="-4"> </tspan><tspan class="m" style="font-weight:400" dx="8">pole splitting, stability</tspan></text>
+  </svg>

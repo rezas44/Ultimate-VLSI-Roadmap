@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">The chip design flow</title>
+  <desc id="desc">Ten stages from specification to packaged and tested silicon, arranged as a two-row pipeline. Front-end stages (specification, architecture, RTL design, verification) are blue, back-end stages (synthesis and DFT, physical design, signoff, tape-out) are violet, and manufacturing stages (fabrication, packaging and test) are amber. A dashed loop returns from verification to RTL design.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111a3a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
+    <marker id="arrLoop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#22d3ee"/></marker>
+    <style>
+      .ftitle { font: 700 17px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .fsub { font: 400 13px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+      .m { font-family: Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #e2e8f0; }
+      .muted { fill: #94a3b8; }
+      .stitle { font: 700 16px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .ssub { font: 400 12.5px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .num { font: 700 11px Consolas, Menlo, 'DejaVu Sans Mono', monospace; letter-spacing: 1px; }
+      .flow { fill: none; stroke: #64748b; stroke-width: 2; }
+      .pulse { fill: none; stroke: #22d3ee; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 6 60; animation: flow 1.6s linear infinite; }
+      .loop { fill: none; stroke: #22d3ee; stroke-width: 1.6; stroke-dasharray: 5 5; animation: dash 1.2s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 66; } to { stroke-dashoffset: 0; } }
+      @keyframes dash { from { stroke-dashoffset: 10; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <rect width="1200" height="400" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="400" rx="16" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="16" fill="none" stroke="#475569" stroke-opacity="0.6"/>
+  <text class="ftitle" x="32" y="44">Figure: The chip design flow</text>
+  <text class="fsub" x="32" y="66">From an idea on paper to packaged, tested silicon</text>
+  <rect x="1036" y="33" width="14" height="14" rx="4" fill="#fbbf24" fill-opacity="0.25" stroke="#fbbf24"/>
+  <text class="t" x="1058" y="45" font-size="13">Manufacturing</text>
+  <rect x="938" y="33" width="14" height="14" rx="4" fill="#a78bfa" fill-opacity="0.25" stroke="#a78bfa"/>
+  <text class="t" x="960" y="45" font-size="13">Back-end</text>
+  <rect x="834" y="33" width="14" height="14" rx="4" fill="#60a5fa" fill-opacity="0.25" stroke="#60a5fa"/>
+  <text class="t" x="856" y="45" font-size="13">Front-end</text>
+  <path class="flow" d="M228 160.0 H267" marker-end="url(#arr)"/>
+  <path class="flow" d="M463 160.0 H502" marker-end="url(#arr)"/>
+  <path class="flow" d="M698 160.0 H737" marker-end="url(#arr)"/>
+  <path class="flow" d="M933 160.0 H972" marker-end="url(#arr)"/>
+  <path class="flow" d="M1070.0 206 V264" marker-end="url(#arr)"/>
+  <path class="flow" d="M972 310.0 H933" marker-end="url(#arr)"/>
+  <path class="flow" d="M737 310.0 H698" marker-end="url(#arr)"/>
+  <path class="flow" d="M502 310.0 H463" marker-end="url(#arr)"/>
+  <path class="flow" d="M267 310.0 H228" marker-end="url(#arr)"/>
+  <path class="pulse" d="M228 160.0 H267" style="animation-delay:-0.00s"/>
+  <path class="pulse" d="M463 160.0 H502" style="animation-delay:-0.17s"/>
+  <path class="pulse" d="M698 160.0 H737" style="animation-delay:-0.34s"/>
+  <path class="pulse" d="M933 160.0 H972" style="animation-delay:-0.51s"/>
+  <path class="pulse" d="M1070.0 206 V264" style="animation-delay:-0.68s"/>
+  <path class="pulse" d="M972 310.0 H933" style="animation-delay:-0.85s"/>
+  <path class="pulse" d="M737 310.0 H698" style="animation-delay:-1.02s"/>
+  <path class="pulse" d="M502 310.0 H463" style="animation-delay:-1.19s"/>
+  <path class="pulse" d="M267 310.0 H228" style="animation-delay:-1.36s"/>
+  <path class="loop" d="M835.0 114 V102 Q835.0 92 825.0 92 H610.0 Q600.0 92 600.0 102 V112" marker-end="url(#arrLoop)"/>
+  <rect x="625.5" y="81" width="184" height="22" rx="11" fill="#0d1530" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <text class="t" x="717.5" y="96.5" font-size="12" text-anchor="middle" fill="#22d3ee">bug found → fix RTL, re-run</text>
+  <g>
+    <rect x="36" y="118" width="188" height="84" rx="12" fill="#131c38" stroke="#60a5fa" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="37" y="119" width="186" height="82" rx="11" fill="#60a5fa" fill-opacity="0.07"/>
+    <rect x="50" y="132" width="26" height="18" rx="5" fill="#60a5fa" fill-opacity="0.2"/>
+    <text class="num" x="63" y="145" text-anchor="middle" fill="#60a5fa">01</text>
+    <text class="stitle" x="50" y="172">Specification</text>
+    <text class="ssub" x="50" y="190">features · PPA targets</text>
+  </g>
+  <g>
+    <rect x="271" y="118" width="188" height="84" rx="12" fill="#131c38" stroke="#60a5fa" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="272" y="119" width="186" height="82" rx="11" fill="#60a5fa" fill-opacity="0.07"/>
+    <rect x="285" y="132" width="26" height="18" rx="5" fill="#60a5fa" fill-opacity="0.2"/>
+    <text class="num" x="298" y="145" text-anchor="middle" fill="#60a5fa">02</text>
+    <text class="stitle" x="285" y="172">Architecture</text>
+    <text class="ssub" x="285" y="190">blocks · interfaces</text>
+  </g>
+  <g>
+    <rect x="506" y="118" width="188" height="84" rx="12" fill="#131c38" stroke="#60a5fa" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="507" y="119" width="186" height="82" rx="11" fill="#60a5fa" fill-opacity="0.07"/>
+    <rect x="520" y="132" width="26" height="18" rx="5" fill="#60a5fa" fill-opacity="0.2"/>
+    <text class="num" x="533" y="145" text-anchor="middle" fill="#60a5fa">03</text>
+    <text class="stitle" x="520" y="172">RTL Design</text>
+    <text class="ssub" x="520" y="190">Verilog / SystemVerilog</text>
+  </g>
+  <g>
+    <rect x="741" y="118" width="188" height="84" rx="12" fill="#131c38" stroke="#60a5fa" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="742" y="119" width="186" height="82" rx="11" fill="#60a5fa" fill-opacity="0.07"/>
+    <rect x="755" y="132" width="26" height="18" rx="5" fill="#60a5fa" fill-opacity="0.2"/>
+    <text class="num" x="768" y="145" text-anchor="middle" fill="#60a5fa">04</text>
+    <text class="stitle" x="755" y="172">Verification</text>
+    <text class="ssub" x="755" y="190">UVM · formal</text>
+  </g>
+  <g>
+    <rect x="976" y="118" width="188" height="84" rx="12" fill="#131c38" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="977" y="119" width="186" height="82" rx="11" fill="#a78bfa" fill-opacity="0.07"/>
+    <rect x="990" y="132" width="26" height="18" rx="5" fill="#a78bfa" fill-opacity="0.2"/>
+    <text class="num" x="1003" y="145" text-anchor="middle" fill="#a78bfa">05</text>
+    <text class="stitle" x="990" y="172">Synthesis &amp; DFT</text>
+    <text class="ssub" x="990" y="190">SDC · scan</text>
+  </g>
+  <g>
+    <rect x="976" y="268" width="188" height="84" rx="12" fill="#131c38" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="977" y="269" width="186" height="82" rx="11" fill="#a78bfa" fill-opacity="0.07"/>
+    <rect x="990" y="282" width="26" height="18" rx="5" fill="#a78bfa" fill-opacity="0.2"/>
+    <text class="num" x="1003" y="295" text-anchor="middle" fill="#a78bfa">06</text>
+    <text class="stitle" x="990" y="322">Physical Design</text>
+    <text class="ssub" x="990" y="340">floorplan → route</text>
+  </g>
+  <g>
+    <rect x="741" y="268" width="188" height="84" rx="12" fill="#131c38" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="742" y="269" width="186" height="82" rx="11" fill="#a78bfa" fill-opacity="0.07"/>
+    <rect x="755" y="282" width="26" height="18" rx="5" fill="#a78bfa" fill-opacity="0.2"/>
+    <text class="num" x="768" y="295" text-anchor="middle" fill="#a78bfa">07</text>
+    <text class="stitle" x="755" y="322">Signoff</text>
+    <text class="ssub" x="755" y="340">STA · DRC · LVS</text>
+  </g>
+  <g>
+    <rect x="506" y="268" width="188" height="84" rx="12" fill="#131c38" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="507" y="269" width="186" height="82" rx="11" fill="#a78bfa" fill-opacity="0.07"/>
+    <rect x="520" y="282" width="26" height="18" rx="5" fill="#a78bfa" fill-opacity="0.2"/>
+    <text class="num" x="533" y="295" text-anchor="middle" fill="#a78bfa">08</text>
+    <text class="stitle" x="520" y="322">Tape-out</text>
+    <text class="ssub" x="520" y="340">GDSII</text>
+  </g>
+  <g>
+    <rect x="271" y="268" width="188" height="84" rx="12" fill="#131c38" stroke="#fbbf24" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="272" y="269" width="186" height="82" rx="11" fill="#fbbf24" fill-opacity="0.07"/>
+    <rect x="285" y="282" width="26" height="18" rx="5" fill="#fbbf24" fill-opacity="0.2"/>
+    <text class="num" x="298" y="295" text-anchor="middle" fill="#fbbf24">09</text>
+    <text class="stitle" x="285" y="322">Fabrication</text>
+    <text class="ssub" x="285" y="340">foundry</text>
+  </g>
+  <g>
+    <rect x="36" y="268" width="188" height="84" rx="12" fill="#131c38" stroke="#fbbf24" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="37" y="269" width="186" height="82" rx="11" fill="#fbbf24" fill-opacity="0.07"/>
+    <rect x="50" y="282" width="26" height="18" rx="5" fill="#fbbf24" fill-opacity="0.2"/>
+    <text class="num" x="63" y="295" text-anchor="middle" fill="#fbbf24">10</text>
+    <text class="stitle" x="50" y="322">Packaging &amp; Test</text>
+    <text class="ssub" x="50" y="340">ATE · binning</text>
+  </g>
+  <text class="t muted" x="36" y="386" font-size="12.5">Front-end: what the chip does  ·  Back-end: how it is built in silicon  ·  Manufacturing: making and testing real parts</text>
+</svg>

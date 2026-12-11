@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="0 0 1100 510" role="img" aria-labelledby="title desc">
+  <title id="title">Asynchronous (dual-clock) FIFO</title>
+  <desc id="desc">Block diagram of a dual-clock FIFO. The write clock domain (wclk) on the left holds the write pointer, which counts in binary and converts to Gray code, and the full logic. The read clock domain (rclk) on the right holds the read pointer and the empty logic. A dual-port memory sits on the clock domain boundary. The Gray-coded write pointer crosses into the read domain through a two-flip-flop synchronizer, and the Gray-coded read pointer crosses into the write domain through another two-flip-flop synchronizer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111a3a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#cbd5e1"/></marker>
+    <marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#22d3ee"/></marker>
+    <marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f472b6"/></marker>
+    <marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fbbf24"/></marker>
+    <style>
+      .ftitle { font: 700 17px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .fsub { font: 400 13px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+      .m { font-family: Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #e2e8f0; }
+      .muted { fill: #94a3b8; }
+      .blk { fill: #131c38; stroke-width: 1.6; }
+      .bt { font: 700 14.5px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .bs { font: 400 12.5px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .sig { font: 600 12.5px Consolas, Menlo, 'DejaVu Sans Mono', monospace; }
+      .w { fill: none; stroke: #cbd5e1; stroke-width: 1.6; }
+      .wc { fill: none; stroke: #22d3ee; stroke-width: 1.8; }
+      .wp { fill: none; stroke: #f472b6; stroke-width: 1.8; }
+      .ck { fill: none; stroke: #fbbf24; stroke-width: 1.3; }
+      .ff { fill: #0f172a; stroke: #e2e8f0; stroke-width: 1.4; }
+      .pulseC { fill: none; stroke: #ecfeff; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 4 400; animation: flowC 3s linear infinite; }
+      .pulseP { fill: none; stroke: #fdf2f8; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 4 400; animation: flowC 3s linear infinite; animation-delay: -1.5s; }
+      @keyframes flowC { from { stroke-dashoffset: 404; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <rect width="1100" height="510" rx="16" fill="url(#bg)"/>
+  <rect width="1100" height="510" rx="16" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1099" height="509" rx="16" fill="none" stroke="#475569" stroke-opacity="0.6"/>
+  <text class="ftitle" x="28" y="40">Figure: Asynchronous (dual-clock) FIFO</text>
+  <text class="fsub" x="28" y="60">Pointers cross the clock boundary in Gray code through 2-flop synchronizers</text>
+  <rect x="20" y="76" width="528" height="418" rx="12" fill="#22d3ee" fill-opacity="0.06" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <rect x="552" y="76" width="526" height="418" rx="12" fill="#f472b6" fill-opacity="0.06" stroke="#f472b6" stroke-opacity="0.35"/>
+  <text class="t" x="36" y="98" font-size="12" font-weight="700" letter-spacing="1.5" fill="#22d3ee">WRITE CLOCK DOMAIN · <tspan font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" letter-spacing="0">wclk</tspan></text>
+  <text class="t" x="1064" y="98" font-size="12" font-weight="700" letter-spacing="1.5" fill="#f472b6" text-anchor="end">READ CLOCK DOMAIN · <tspan font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" letter-spacing="0">rclk</tspan></text>
+  <path d="M550 68 V502" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <rect x="470" y="65" width="160" height="22" rx="11" fill="#111a3a" stroke="#fbbf24" stroke-opacity="0.7"/>
+  <text class="t" x="550" y="80" font-size="12" text-anchor="middle" fill="#fbbf24">clock domain boundary</text>
+  <rect x="455" y="112" width="190" height="150" rx="10" fill="#131c38" stroke="#a78bfa" stroke-width="1.6"/>
+  <text class="bt" x="550" y="134" text-anchor="middle">Dual-port memory</text>
+  <rect x="477" y="146.0" width="146" height="13" rx="2" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="0.8"/>
+  <rect x="477" y="160.5" width="146" height="13" rx="2" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="0.8"/>
+  <rect x="477" y="175.0" width="146" height="13" rx="2" fill="#a78bfa" fill-opacity="0.55" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="0.8"/>
+  <rect x="477" y="189.5" width="146" height="13" rx="2" fill="#a78bfa" fill-opacity="0.55" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="0.8"/>
+  <rect x="477" y="204.0" width="146" height="13" rx="2" fill="#a78bfa" fill-opacity="0.55" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="0.8"/>
+  <rect x="477" y="218.5" width="146" height="13" rx="2" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="0.8"/>
+  <rect x="477" y="233.0" width="146" height="13" rx="2" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="0.8"/>
+  <rect x="477" y="247.5" width="146" height="13" rx="2" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="0.8"/>
+  <rect class="blk" x="190" y="290" width="190" height="70" rx="9" stroke="#22d3ee"/>
+  <text class="bt" x="285.0" y="322.0" text-anchor="middle">Write pointer</text>
+  <text class="bs" x="285.0" y="340.0" text-anchor="middle">binary → Gray</text>
+  <rect class="blk" x="190" y="390" width="190" height="70" rx="9" stroke="#22d3ee"/>
+  <text class="bt" x="285.0" y="422.0" text-anchor="middle">Full logic</text>
+  <text class="bs" x="285.0" y="440.0" text-anchor="middle">compare with synced rgray</text>
+  <rect class="blk" x="720" y="290" width="190" height="70" rx="9" stroke="#f472b6"/>
+  <text class="bt" x="815.0" y="322.0" text-anchor="middle">Empty logic</text>
+  <text class="bs" x="815.0" y="340.0" text-anchor="middle">compare with synced wgray</text>
+  <rect class="blk" x="720" y="390" width="190" height="70" rx="9" stroke="#f472b6"/>
+  <text class="bt" x="815.0" y="422.0" text-anchor="middle">Read pointer</text>
+  <text class="bs" x="815.0" y="440.0" text-anchor="middle">binary → Gray</text>
+  <path class="w" d="M36 140 H453" marker-end="url(#a)"/>
+  <text class="sig" x="44" y="132" text-anchor="start" fill="#e2e8f0">wdata</text>
+  <path class="w" d="M330 290 V210 H453" marker-end="url(#a)"/>
+  <text class="sig" x="340" y="202" text-anchor="start" fill="#e2e8f0">waddr</text>
+  <path class="w" d="M36 315 H188" marker-end="url(#a)"/>
+  <text class="sig" x="44" y="307" text-anchor="start" fill="#e2e8f0">winc</text>
+  <path class="ck" d="M36 343 H188" marker-end="url(#aa)"/>
+  <text class="sig" x="44" y="336" text-anchor="start" fill="#fbbf24">wclk</text>
+  <path class="w" d="M190 425 H38" marker-end="url(#a)"/>
+  <text class="sig" x="44" y="417" text-anchor="start" fill="#e2e8f0">wfull</text>
+  <path class="w" d="M285.0 360 V388" marker-end="url(#a)"/>
+  <path class="w" d="M645 140 H1062" marker-end="url(#a)"/>
+  <text class="sig" x="1056" y="132" text-anchor="end" fill="#e2e8f0">rdata</text>
+  <path class="w" d="M910 405 H960 V210 H647" marker-end="url(#a)"/>
+  <text class="sig" x="730" y="202" text-anchor="start" fill="#e2e8f0">raddr</text>
+  <path class="w" d="M1064 430 H912" marker-end="url(#a)"/>
+  <text class="sig" x="1056" y="422" text-anchor="end" fill="#e2e8f0">rinc</text>
+  <path class="ck" d="M1064 452 H912" marker-end="url(#aa)"/>
+  <text class="sig" x="1056" y="474" text-anchor="end" fill="#fbbf24">rclk</text>
+  <path class="w" d="M860 290 V244" marker-end="url(#a)"/>
+  <text class="sig" x="872" y="254" text-anchor="start" fill="#e2e8f0">rempty</text>
+  <path class="w" d="M765.0 390 V362" marker-end="url(#a)"/>
+  <path class="wc" d="M380 325 H583" marker-end="url(#ac)"/>
+  <path class="wc" d="M621 325 H645" marker-end="url(#ac)"/>
+  <path class="wc" d="M683 325 H718" marker-end="url(#ac)"/>
+  <path class="pulseC" d="M380 325 H720"/>
+  <text class="sig" x="398" y="317" text-anchor="start" fill="#22d3ee">wgray</text>
+  <rect x="574" y="296" width="118" height="60" rx="8" fill="none" stroke="#f472b6" stroke-opacity="0.7" stroke-dasharray="3 3"/>
+  <text class="t" x="633" y="287" font-size="11.5" text-anchor="middle" fill="#f472b6">2-FF sync (rclk)</text>
+  <rect class="ff" x="585" y="305" width="36" height="40" rx="3"/>
+  <path d="M597 345 L603 337 L609 345" fill="none" stroke="#fbbf24" stroke-width="1.3"/>
+  <text class="m" x="603" y="327" font-size="10.5" text-anchor="middle" fill="#94a3b8">FF</text>
+  <path class="ck" d="M603 345 V372"/>
+  <rect class="ff" x="647" y="305" width="36" height="40" rx="3"/>
+  <path d="M659 345 L665 337 L671 345" fill="none" stroke="#fbbf24" stroke-width="1.3"/>
+  <text class="m" x="665" y="327" font-size="10.5" text-anchor="middle" fill="#94a3b8">FF</text>
+  <path class="ck" d="M665 345 V372"/>
+  <path class="ck" d="M603 372 H665 M665 372 H700"/>
+  <text class="sig" x="704" y="376" text-anchor="start" fill="#fbbf24">rclk</text>
+  <path class="wp" d="M720 425 H517" marker-end="url(#ap)"/>
+  <path class="wp" d="M481 425 H457" marker-end="url(#ap)"/>
+  <path class="wp" d="M417 425 H382" marker-end="url(#ap)"/>
+  <path class="pulseP" d="M720 425 H380"/>
+  <text class="sig" x="702" y="417" text-anchor="end" fill="#f472b6">rgray</text>
+  <rect x="408" y="396" width="118" height="60" rx="8" fill="none" stroke="#22d3ee" stroke-opacity="0.7" stroke-dasharray="3 3"/>
+  <text class="t" x="467" y="387" font-size="11.5" text-anchor="middle" fill="#22d3ee">2-FF sync (wclk)</text>
+  <rect class="ff" x="481" y="405" width="36" height="40" rx="3"/>
+  <path d="M493 445 L499 437 L505 445" fill="none" stroke="#fbbf24" stroke-width="1.3"/>
+  <text class="m" x="499" y="427" font-size="10.5" text-anchor="middle" fill="#94a3b8">FF</text>
+  <path class="ck" d="M499 445 V472"/>
+  <rect class="ff" x="419" y="405" width="36" height="40" rx="3"/>
+  <path d="M431 445 L437 437 L443 445" fill="none" stroke="#fbbf24" stroke-width="1.3"/>
+  <text class="m" x="437" y="427" font-size="10.5" text-anchor="middle" fill="#94a3b8">FF</text>
+  <path class="ck" d="M437 445 V472"/>
+  <path class="ck" d="M400 472 H499"/>
+  <text class="sig" x="396" y="476" text-anchor="end" fill="#fbbf24">wclk</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Flip-flop setup and hold timing</title>
+  <desc id="desc">Timing diagram of a flip-flop capturing data on the rising clock edge. D must be stable from t_setup before the edge until t_hold after it; Q changes t_clk-to-q after the edge. An inset shows a setup violation where D changes inside the setup window, risking metastability.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111a3a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/>
+    </marker>
+    <marker id="arrW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e2e8f0"/>
+    </marker>
+    <marker id="arrM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#f87171"/>
+    </marker>
+
+    <style>
+      .ft { font: 700 17px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .fs { font: 400 13px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .t { font: 400 13px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+      .tb { font: 600 13px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+      .m { font: 400 12px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .n { font: 600 14px Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #e2e8f0; }
+      .ns { font: 400 12px Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #e2e8f0; }
+      .dev { font: 700 13px Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #67e8f9; }
+      .w { fill: none; stroke: #cbd5e1; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .dot { fill: #cbd5e1; }
+      .pin { fill: #0f172a; stroke: #cbd5e1; stroke-width: 2; }
+      .ch { stroke: #e2e8f0; stroke-width: 3.2; stroke-linecap: butt; }
+      .gp { stroke: #e2e8f0; stroke-width: 2.4; stroke-linecap: butt; }
+      .ax { fill: none; stroke: #94a3b8; stroke-width: 1.6; }
+      .guide { fill: none; stroke: #64748b; stroke-width: 1; stroke-dasharray: 4 4; }
+    </style>
+  </defs>
+  <rect width="1100" height="420" rx="16" fill="url(#bg)"/>
+  <rect width="1100" height="420" rx="16" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="1098.5" height="418.5" rx="15.5" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text class="ft" x="28" y="38">Figure: Setup time, hold time and clock-to-Q delay</text>
+
+  <rect x="380" y="78" width="70" height="232" fill="#22d3ee" fill-opacity="0.12"/>
+  <rect x="450" y="78" width="45" height="232" fill="#a78bfa" fill-opacity="0.16"/>
+  <line x1="450" y1="76" x2="450" y2="335" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text class="m" x="450" y="70" text-anchor="middle" style="fill:#fbbf24">capture edge</text>
+  <text class="n" x="112" y="108.0" text-anchor="end">CLK</text>
+  <text class="n" x="112" y="190.0" text-anchor="end">D</text>
+  <text class="n" x="112" y="282.0" text-anchor="end">Q</text>
+  <path d="M130 118 H208.0 L212.0 88 H328.0 L332.0 118 H448.0 L452.0 88 H568.0 L572.0 118 H688.0 L692.0 88 H770" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="130,170 252,170 260,185.0 252,200 130,200" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="260,185.0 268,170 552,170 560,185.0 552,200 268,200" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="560,185.0 568,170 770,170 770,200 568,200" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round"/>
+  <text class="t" x="191" y="190" text-anchor="middle">old data</text>
+  <text class="t" x="322" y="190" text-anchor="middle">new data</text>
+  <text class="m" x="665" y="190" text-anchor="middle">next data</text>
+  <polygon points="130,262 257,262 265,277.0 257,292 130,292" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="265,277.0 273,262 497,262 505,277.0 497,292 273,292" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="505,277.0 513,262 770,262 770,292 513,292" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round"/>
+  <text class="m" x="193" y="282" text-anchor="middle">previous</text>
+  <text class="t" x="374" y="282" text-anchor="middle">old data</text>
+  <text class="t" x="640" y="282" text-anchor="middle">new data</text>
+  <path d="M382 150 H448" stroke="#22d3ee" stroke-width="1.6" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path d="M452 150 H493" stroke="#c4b5fd" stroke-width="1.6" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text class="tb" x="415.0" y="142" text-anchor="middle" style="fill:#67e8f9">t<tspan font-size="0.72em" dy="4">setup</tspan></text>
+  <text class="tb" x="474.5" y="142" text-anchor="middle" style="fill:#c4b5fd">t<tspan font-size="0.72em" dy="4">hold</tspan></text>
+  <path d="M380 210 V217 H495 V210" fill="none" stroke="#4ade80" stroke-width="1.6"/>
+  <text class="m" x="437.5" y="234" text-anchor="middle" style="fill:#4ade80">data must be stable</text>
+  <line x1="505" y1="294" x2="505" y2="318" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M452 312 H503" stroke="#f472b6" stroke-width="1.6" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text class="tb" x="515" y="317" style="fill:#f9a8d4">t<tspan font-size="0.72em" dy="4">clk→q</tspan></text>
+  <rect x="130" y="361" width="16" height="12" rx="2" fill="#22d3ee" fill-opacity="0.35"/>
+  <text class="m" x="154" y="372">setup window: D settled before the edge</text>
+  <rect x="420" y="361" width="16" height="12" rx="2" fill="#a78bfa" fill-opacity="0.45"/>
+  <text class="m" x="444" y="372">hold window: D kept after the edge</text>
+  <text class="m" x="130" y="396">Setup check: longest path delay ≤ T<tspan font-size="0.75em" dy="3">clk</tspan><tspan dy="-3" dx="3">−</tspan><tspan dx="3">t</tspan><tspan font-size="0.75em" dy="3">setup</tspan><tspan dy="-3">.</tspan><tspan dx="14">Hold check: shortest path delay ≥ t</tspan><tspan font-size="0.75em" dy="3">hold</tspan><tspan dy="-3">.</tspan><tspan dx="6">(Path delays include t</tspan><tspan font-size="0.75em" dy="3">clk→q</tspan><tspan dy="-3">.)</tspan></text>
+  <rect x="800" y="62" width="272" height="320" rx="12" fill="#f87171" fill-opacity="0.05" stroke="#f87171" stroke-opacity="0.55"/>
+  <text class="tb" x="816" y="88" style="fill:#fca5a5">Setup violation</text>
+  <rect x="935" y="106" width="50" height="190" fill="#f87171" fill-opacity="0.13"/>
+  <line x1="985" y1="102" x2="985" y2="296" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text class="n" x="862" y="132.5" text-anchor="end">CLK</text>
+  <text class="n" x="862" y="189.5" text-anchor="end">D</text>
+  <text class="n" x="862" y="253.5" text-anchor="end">Q</text>
+  <path d="M872 115 H923.0 L927.0 140 H983.0 L987.0 115 H1058" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="872,172 954,172 962,184.5 954,197 872,197" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="962,184.5 970,172 1058,172 1058,197 970,197" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M954 184.5 L962 172 M954 184.5 L962 197 M962 172 L970 184.5 M962 197 L970 184.5" stroke="#f87171" stroke-width="2.6" fill="none"/>
+  <text class="m" x="913" y="189" text-anchor="middle">old</text>
+  <text class="m" x="1018" y="189" text-anchor="middle">new</text>
+  <polygon points="872,236 1000,236 1008,248.5 1000,261 872,261" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round"/>
+  <text class="m" x="930" y="253" text-anchor="middle">old</text>
+  <path d="M1008 248.5 q4 -9 8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="#f87171" stroke-width="2.4"/>
+  <path d="M1048 248.5 L1058 236 M1048 248.5 L1058 261" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="3 3" fill="none"/>
+  <text class="m" x="1027" y="279" text-anchor="middle" style="fill:#f87171">0 or 1?</text>
+  <text class="tb" x="936.0" y="326" text-anchor="middle" style="fill:#f87171">metastability risk</text>
+  <text class="m" x="936.0" y="348" text-anchor="middle">D changes inside the setup window,</text>
+  <text class="m" x="936.0" y="365" text-anchor="middle">so Q may hang between 0 and 1.</text>
+  </svg>
