@@ -1,0 +1,14 @@
+The Ultimate VLSI Roadmap is dual-licensed:
+
+  * Guides, text, and figures (all Markdown files, assets/, and docs/)
+    are licensed under the Creative Commons Attribution 4.0 International
+    License (CC BY 4.0). See LICENSE-DOCS.
+    You may share and adapt them for any purpose, as long as you give
+    appropriate credit and link back to this repository.
+
+  * Source code (everything under examples/: HDL, testbenches, scripts,
+    Makefiles, constraints, and configuration files) is licensed under
+    the MIT License. See LICENSE-CODE.
+
+Third-party videos, books, tools, and websites linked from this guide
+belong to their respective owners and are not covered by these licenses.
