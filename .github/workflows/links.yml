@@ -1,0 +1,26 @@
+name: 🔗 Link Check
+
+on:
+  push:
+    paths: ["**.md"]
+  pull_request:
+    paths: ["**.md"]
+  schedule:
+    - cron: "0 3 * * 1"   # every Monday, so dead links get noticed
+  workflow_dispatch:
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          # Some sites (Reddit, Cloudflare-protected pages) block bots with 403/429.
+          args: >-
+            --no-progress
+            --accept 200,204,206,403,429
+            --max-retries 3
+            --timeout 30
+            './**/*.md'
+          fail: true

@@ -1,0 +1,20 @@
+name: 🔗 Report a broken or outdated link
+description: A link is dead, moved, or points to outdated content
+title: "[Link] "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: 🔗 Which link?
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: 📄 In which file / section?
+      placeholder: README.md › Stage 4
+  - type: input
+    id: replacement
+    attributes:
+      label: ✅ Suggested replacement (if you know one)

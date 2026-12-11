@@ -1,0 +1,48 @@
+name: 📚 Suggest a resource
+description: Recommend a course, playlist, book, tool, or project for the roadmap
+title: "[Resource] "
+labels: ["resource"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: 🔗 Link
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 🗺️ Where does it fit?
+      options:
+        - Stage 0 · Foundations & Toolkit
+        - Stage 1 · Digital Logic & Computer Architecture
+        - Stage 2 · CMOS & VLSI Fundamentals
+        - Stage 3 · RTL Design
+        - Stage 4 · Verification
+        - Stage 5 · Synthesis, STA & DFT
+        - Stage 6 · Physical Design
+        - Stage 7 · Analog & Mixed-Signal
+        - Stage 8 · FPGA
+        - Specializations (RF, memory, packaging, ...)
+        - Interview prep / Career
+        - Bangladesh-specific
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: cost
+    attributes:
+      label: 💸 Cost
+      options:
+        - Free
+        - Free with account
+        - Paid (standard reference book)
+        - Paid
+  - type: textarea
+    id: why
+    attributes:
+      label: 💡 Why is it great?
+      description: What does it teach, who is it for, and why is it better than what's already listed?
+    validations:
+      required: true
